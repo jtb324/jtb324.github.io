@@ -45,8 +45,8 @@ disableContact = false
 enable = true
 intro = "Hi, my name is"
 title = "James Baker"
-subtitle = "PhD Candidate & Researcher"
-content = "I am a PhD Graduate Student in the Human Genetics program at Vanderbilt University. Welcome to my portfolio."
+subtitle = "PhD Researcher"
+content = "I am a PhD researcher in the Division of Genetic Medicine at Vanderbilt University. Welcome to my portfolio."
 image = "/images/profile_pict.png"
 [params.hero.bottomImage]
 enable = true
@@ -66,7 +66,7 @@ url = "https://www.linkedin.com/in/james-baker-233243339"
 [params.about]
 enable = true
 title = "About Me"
-content = "I am a PhD student in the Human Genetics Program at Vanderbilt University. My research focuses on how we can leverage distant relatedness in large biobanks linked to electronic health data to explore the genetic causes of disease. To investigate this, I design pipelines and software in (*mostly*) Python and R for both local HPC environments and the cloud environments to implement novel statistical methods or to efficiently scale existing methods to modern large biobanks (BioVU, All of Us, and UK Biobank). Additionally, I have an interest in how we can leverage modern high performance data science packages (such as Polars and DuckDB) and software best practices to design reliable, scalable, and maintainable research software."
+content = "I am a PhD researcher in the Division of Genetic Medicine at Vanderbilt University. My research primarily focuses on how we can leverage distant relatedness in large biobanks linked to electronic health data to explore the genetic causes of disease. To investigate this, I designed pipelines and software in (*mostly*) Python and R for both local HPC environments and the cloud environments to implement novel statistical methods or to efficiently scale existing methods to modern large biobanks (BioVU, All of Us, and UK Biobank). Additionally, I have an interest in how we can leverage modern high performance data science packages (such as Polars and DuckDB) and software best practices to design reliable, scalable, and maintainable research software."
 
 [params.skills]
 enable = true
